@@ -218,7 +218,7 @@ Additional public coding-platform profile links have not been included because t
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=varshaaaparmar&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies" />
+<img src="https://raw.githubusercontent.com/varshaaaparmar/varshaaaparmar/profile-graphics/developer-trophies.svg" width="100%" />
 
 </div>
 
@@ -228,7 +228,7 @@ Additional public coding-platform profile links have not been included because t
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=varshaaaparmar&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=A78BFA&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+<img src="https://raw.githubusercontent.com/varshaaaparmar/varshaaaparmar/profile-graphics/developer-trophies.svg" width="100%" />
 
 </div>
 
