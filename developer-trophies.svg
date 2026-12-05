@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<rect width="900" height="230" rx="16" fill="#0d1117"/>
+<text x="28" y="40" fill="#c4b5fd" font-size="22" font-family="Arial" font-weight="bold">varshaaaparmar | Developer Statistics</text>
+<text x="28" y="65" fill="#8b949e" font-size="12" font-family="Arial">A snapshot of public GitHub activity</text>
+<rect x="28" y="92" width="200" height="105" rx="12" fill="#161b22" stroke="#4338ca"/>
+<text x="44" y="132" fill="#a78bfa" font-size="13" font-family="Arial">CONTRIBUTIONS</text>
+<text x="44" y="169" fill="#ffffff" font-size="27" font-family="Arial" font-weight="bold">95</text>
+<rect x="246" y="92" width="200" height="105" rx="12" fill="#161b22" stroke="#4338ca"/>
+<text x="262" y="132" fill="#a78bfa" font-size="13" font-family="Arial">PUBLIC REPOS</text>
+<text x="262" y="169" fill="#ffffff" font-size="27" font-family="Arial" font-weight="bold">17</text>
+<rect x="464" y="92" width="200" height="105" rx="12" fill="#161b22" stroke="#4338ca"/>
+<text x="480" y="132" fill="#a78bfa" font-size="13" font-family="Arial">TOTAL STARS</text>
+<text x="480" y="169" fill="#ffffff" font-size="27" font-family="Arial" font-weight="bold">0</text>
+<rect x="682" y="92" width="200" height="105" rx="12" fill="#161b22" stroke="#4338ca"/>
+<text x="698" y="132" fill="#a78bfa" font-size="13" font-family="Arial">FOLLOWERS</text>
+<text x="698" y="169" fill="#ffffff" font-size="27" font-family="Arial" font-weight="bold">0</text>
+<text x="28" y="218" fill="#8b949e" font-size="10" font-family="Arial">Generated automatically from GitHub GraphQL data</text>
+</svg>
